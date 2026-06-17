@@ -1,0 +1,216 @@
+Atividade 1:
+
+SIMPLES
+1. Oferta Relâmpago
+
+Crie promoções com tempo limitado, como "Somente hoje" ou "Últimas 3 horas". A sensação de urgência incentiva os clientes a decidir mais rápido e aumenta as chances de compra.
+
+Exemplo:
+"Compre hoje e ganhe 15% de desconto até às 18h."
+
+2. Programa de Fidelidade
+
+Recompense clientes que compram com frequência. Isso aumenta o retorno dos consumidores e fortalece o relacionamento com a marca.
+
+Exemplo:
+"A cada 10 compras, ganhe um produto ou desconto especial."
+
+3. Venda Combinada (Combo)
+
+Ofereça produtos complementares com um preço mais atrativo quando comprados juntos. Isso aumenta o valor médio de cada venda.
+
+Exemplo:
+"Leve o produto principal + acessório e economize 20% no conjunto."
+
+Essas estratégias são fáceis de implementar, exigem baixo investimento e podem gerar resultados rápidos no aumento das vendas.
+
+CRAFT
+
+C — Contexto
+
+Um comércio busca aumentar suas vendas de forma prática e rápida, utilizando ações simples que possam ser implementadas com poucos recursos.
+
+R — Role (Papel)
+
+Você é um consultor especializado em marketing, varejo e estratégias de vendas para pequenos e médios negócios.
+
+A — Ação
+
+Crie 3 estratégias simples e eficazes para motivar vendas em um comércio.
+
+F — Formato
+
+Apresente a resposta em uma lista numerada contendo:
+
+Nome da estratégia;
+Descrição breve;
+Exemplo prático de aplicação;
+Benefício esperado.
+T — Tom
+
+Utilize um tom profissional, objetivo, inspirador e orientado para resultados.
+
+Prompt final em CRAFT
+
+Contexto: Um comércio deseja aumentar suas vendas por meio de ações simples, práticas e de rápida implementação.
+Papel: Você é um consultor especializado em marketing, varejo e estratégias de vendas para pequenos e médios negócios.
+Ação: Crie 3 estratégias simples e eficazes para motivar vendas em um comércio.
+Formato: Apresente cada estratégia com nome, descrição breve, exemplo prático de aplicação e benefício esperado. Organize a resposta em uma lista numerada.
+Tom: Profissional, objetivo, inspirador e focado em resultados.
+
+
+COSTAR
+C — Context (Contexto)
+
+Um comércio deseja aumentar suas vendas utilizando ações simples, práticas e de fácil implementação, sem exigir grandes investimentos.
+
+O — Objective (Objetivo)
+
+Gerar ideias de estratégias que incentivem os clientes a comprar mais e aumentem o faturamento do comércio.
+
+S — Style (Estilo)
+
+Claro, objetivo, prático e orientado para resultados.
+
+T — Tone (Tom)
+
+Profissional, motivador e acessível.
+
+A — Audience (Público-alvo)
+
+Proprietários, gestores e vendedores de pequenos e médios comércios.
+
+R — Response (Resposta)
+
+Apresente 3 estratégias simples de vendas. Para cada uma, inclua:
+
+Nome da estratégia;
+Como funciona;
+Exemplo prático de aplicação;
+Benefício esperado.
+Prompt final em COSTAR
+
+Contexto: Um comércio deseja aumentar suas vendas por meio de ações simples, práticas e de baixo custo.
+Objetivo: Criar 3 estratégias eficazes para incentivar compras e aumentar o faturamento.
+Estilo: Claro, objetivo e focado em aplicações práticas.
+Tom: Profissional, motivador e acessível.
+Público-alvo: Proprietários, gestores e vendedores de pequenos e médios comércios.
+Resposta: Apresente 3 estratégias simples de vendas. Para cada estratégia, informe o nome, como funciona, um exemplo prático de aplicação e o benefício esperado. Organize a resposta de forma estruturada e fácil de implementar.
+
+Atividade 2:
+
+Prompt simples melhorado 
+
+
+Atuando como um especialista em Copa do Mundo e futebol internacional, explique de forma clara, detalhada e envolvente os principais aspectos da Copa do Mundo. Aborde a história da competição, seu formato atual, as seleções mais vitoriosas, os maiores jogadores da história do torneio, momentos marcantes, curiosidades e as expectativas para as próximas edições. Organize a resposta em tópicos, utilize exemplos relevantes e adapte a linguagem para um público que deseja aprender mais sobre o maior evento do futebol mundial.
+
+Prompt RTf 
+
+R – Role (Papel)
+Atuando como um especialista em Copa do Mundo e futebol internacional, com amplo conhecimento sobre a história, estatísticas, regulamentos e principais acontecimentos do torneio.
+
+T – Task (Tarefa)
+Explique de forma clara, detalhada e envolvente os principais aspectos da Copa do Mundo, incluindo sua origem, evolução ao longo dos anos, formato atual da competição, seleções mais vitoriosas, jogadores históricos, momentos marcantes, curiosidades e perspectivas para as próximas edições.
+
+F – Format (Formato)
+Organize a resposta em seções com títulos e subtítulos. Inclua:
+
+Introdução sobre a Copa do Mundo;
+História e evolução do torneio;
+Formato atual da competição;
+Seleções mais vencedoras;
+Maiores jogadores da história;
+Jogos e momentos inesquecíveis;
+Curiosidades relevantes;
+Conclusão com as expectativas para o futuro da competição.
+Prompt final em RTF
+
+Atuando como um especialista em Copa do Mundo e futebol internacional, explique de forma clara, detalhada e envolvente os principais aspectos da Copa do Mundo. Aborde a origem e a história do torneio, sua evolução ao longo dos anos, o formato atual da competição, as seleções mais vitoriosas, os maiores jogadores da história, os momentos mais marcantes, curiosidades relevantes e as expectativas para as próximas edições. Organize o conteúdo em seções e subtópicos, utilizando uma linguagem acessível, informativa e interessante para leitores que desejam aprofundar seus conhecimentos sobre o maior evento do futebol mundial
+
+C — Contexto
+
+A Copa do Mundo é o maior torneio de futebol do mundo e desperta o interesse de milhões de pessoas que desejam conhecer sua história, funcionamento, seleções, jogadores e momentos mais importantes.
+
+R — Role (Papel)
+
+Atue como um especialista em Copa do Mundo e futebol internacional, com profundo conhecimento sobre a história, estatísticas, regulamentos e grandes acontecimentos do torneio.
+
+A — Ação
+
+Explique de forma detalhada os principais aspectos da Copa do Mundo, destacando sua origem, evolução, formato atual, seleções mais vitoriosas, grandes jogadores, momentos históricos, curiosidades e perspectivas futuras.
+
+F — Formato
+
+Estruture a resposta com:
+
+Introdução;
+História da Copa do Mundo;
+Formato atual da competição;
+Seleções mais vencedoras;
+Maiores jogadores da história do torneio;
+Momentos marcantes;
+Curiosidades;
+Conclusão.
+T — Tom
+
+Utilize um tom informativo, envolvente, didático e acessível, mantendo a credibilidade de um especialista e tornando o conteúdo interessante para leitores de diferentes níveis de conhecimento sobre futebol.
+
+Prompt CRAFT
+
+Contexto: A Copa do Mundo é o principal torneio de futebol do planeta e atrai o interesse de pessoas que desejam compreender sua importância, história e impacto no esporte mundial.
+Role: Atue como um especialista em Copa do Mundo e futebol internacional, com amplo conhecimento sobre a competição.
+Ação: Explique de forma completa os principais aspectos da Copa do Mundo, incluindo sua origem, evolução histórica, formato atual, seleções mais vitoriosas, jogadores que marcaram época, momentos inesquecíveis, curiosidades e expectativas para as próximas edições.
+Formato: Organize o conteúdo em seções com títulos claros: Introdução, História, Formato Atual, Seleções Mais Vencedoras, Grandes Jogadores, Momentos Marcantes, Curiosidades e Conclusão.
+Tom: Informativo, envolvente, didático e acessível, combinando profundidade de conhecimento com uma linguagem fácil de compreender.
+
+Prompt COSTAR
+
+C — Context (Contexto)
+
+A Copa do Mundo é a competição de futebol mais prestigiada do mundo, reunindo as melhores seleções nacionais e despertando interesse global. O público deseja compreender sua história, importância, formato, principais protagonistas e impacto no esporte.
+
+O — Objective (Objetivo)
+
+Fornecer uma explicação completa e envolvente sobre a Copa do Mundo, destacando seus aspectos históricos, competitivos e culturais.
+
+S — Style (Estilo)
+
+Didático, organizado, informativo e rico em detalhes relevantes.
+
+T — Tone (Tom)
+
+Profissional, envolvente e acessível para leitores de todos os níveis de conhecimento sobre futebol.
+
+A — Audience (Público-Alvo)
+
+Torcedores, estudantes, jornalistas, criadores de conteúdo e qualquer pessoa interessada em aprender mais sobre a Copa do Mundo.
+
+R — Response (Resposta)
+
+Apresente o conteúdo em seções organizadas, incluindo:
+
+Introdução à Copa do Mundo;
+História e evolução do torneio;
+Formato atual da competição;
+Seleções mais vitoriosas;
+Maiores jogadores da história da Copa;
+Partidas e momentos históricos;
+Curiosidades relevantes;
+Impacto cultural e econômico;
+Perspectivas para as próximas edições.
+Prompt final em CO-STAR
+
+Contexto: A Copa do Mundo é o maior torneio de futebol do planeta e possui enorme relevância esportiva, cultural e econômica. Muitas pessoas desejam compreender melhor sua história, funcionamento e importância no cenário mundial.
+
+Objetivo: Explicar de forma completa e envolvente os principais aspectos da Copa do Mundo, destacando sua evolução, impacto e legado.
+
+Estilo: Didático, organizado, informativo e detalhado.
+
+Tom: Profissional, envolvente e acessível.
+
+Público-alvo: Torcedores, estudantes, jornalistas, criadores de conteúdo e interessados em futebol.
+
+Resposta: Estruture o conteúdo em seções claras abordando a introdução à Copa do Mundo, sua história e evolução, formato atual da competição, seleções mais vencedoras, grandes jogadores, momentos históricos marcantes, curiosidades, impacto cultural e econômico e expectativas para as próximas edições. Utilize exemplos, estatísticas relevantes e uma linguagem fácil de compreender.
+
+
+
